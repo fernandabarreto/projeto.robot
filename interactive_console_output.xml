@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.0.1 (Python 3.12.4 on win32)" generated="2024-06-21T17:17:54.018720" rpa="false" schemaversion="5">
-<suite id="s1" name="Robot Interactive Console" source="c:\Users\01856889181\.vscode\extensions\robocorp.robotframework-lsp-1.12.0\src\robotframework_ls\vendored\robotframework_interactive\robot_interactive_console.robot">
+<robot generator="Robot 7.2.2 (Python 3.13.3 on win32)" generated="2025-10-02T21:05:47.067163" rpa="false" schemaversion="5">
+<suite id="s1" name="Robot Interactive Console" source="c:\Users\Gledson\.vscode\extensions\robocorp.robotframework-lsp-1.13.0\src\robotframework_ls\vendored\robotframework_interactive\robot_interactive_console.robot">
 <test id="s1-t1" name="Default Task/Test" line="5">
 <kw name="Interpreter Main Loop" owner="MainLoop">
-<status status="PASS" start="2024-06-21T17:17:54.051427" elapsed="13.885250"/>
+<status status="PASS" start="2025-10-02T21:05:47.151701" elapsed="10.119801"/>
 </kw>
-<status status="PASS" start="2024-06-21T17:17:54.051427" elapsed="13.886250"/>
+<status status="PASS" start="2025-10-02T21:05:47.150033" elapsed="10.121983"/>
 </test>
-<status status="PASS" start="2024-06-21T17:17:54.020720" elapsed="13.916957"/>
+<status status="PASS" start="2025-10-02T21:05:47.071043" elapsed="10.202734"/>
 </suite>
 <statistics>
 <total>
@@ -16,10 +16,10 @@
 <tag>
 </tag>
 <suite>
-<stat pass="1" fail="0" skip="0" id="s1" name="Robot Interactive Console">Robot Interactive Console</stat>
+<stat name="Robot Interactive Console" id="s1" pass="1" fail="0" skip="0">Robot Interactive Console</stat>
 </suite>
 </statistics>
 <errors>
-<msg time="2024-06-21T17:17:54.012702" level="WARN">Error in file 'c:\Users\01856889181\.vscode\extensions\robocorp.robotframework-lsp-1.12.0\src\robotframework_ls\vendored\robotframework_interactive\robot_interactive_console.robot' on line 4: Singular section headers like '*** Test Case ***' are deprecated. Use plural format like '*** Test Cases ***' instead.</msg>
+<msg time="2025-10-02T21:05:47.053275" level="WARN">Error in file 'c:\Users\Gledson\.vscode\extensions\robocorp.robotframework-lsp-1.13.0\src\robotframework_ls\vendored\robotframework_interactive\robot_interactive_console.robot' on line 4: Singular section headers like '*** Test Case ***' are deprecated. Use plural format like '*** Test Cases ***' instead.</msg>
 </errors>
 </robot>

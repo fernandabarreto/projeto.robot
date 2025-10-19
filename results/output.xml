@@ -1,0 +1,1047 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.2.2 (Python 3.13.3 on win32)" generated="2025-10-07T09:18:03.277016" rpa="false" schemaversion="5">
+<suite id="s1" name="Extra" source="C:\projetos-robot\testcase\extra.robot">
+<test id="s1-t1" name="CT001 - Cadastro de um usuario" line="15">
+<kw name="Abrir navegador" owner="global" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:04.080694" level="INFO">Opening browser 'Chrome' to base url 'https://testautomationpractice.blogspot.com/'.</msg>
+<arg>${url.extra}</arg>
+<arg>${url.BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-10-07T09:18:04.078608" elapsed="10.091968"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:18:04.076865" elapsed="10.094110"/>
+</kw>
+<kw name="GIVEN que faça cadastro no sistema" owner="extra_service">
+<kw name="dados do cadastro" owner="extra_dao">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:14.180385" level="INFO">Typing text 'Fernanda' into text field '//input[@id='name'] '.</msg>
+<arg>${cadastro.campoNome}</arg>
+<arg>${cadastro.nome}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:18:14.176997" elapsed="0.293341"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:14.475150" level="INFO">Typing text 'Fernanda@gmail.com' into text field '//input[@id='email']'.</msg>
+<arg>${cadastro.campoEmail}</arg>
+<arg>${cadastro.email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:18:14.470805" elapsed="0.472842"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:14.947022" level="INFO">Typing text '6123456977' into text field '//input[@id='phone']'.</msg>
+<arg>${cadastro.campoPhone}</arg>
+<arg>${cadastro.telefone}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:18:14.944141" elapsed="0.268119"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:15.215436" level="INFO">Typing text 'FGAN - Rua Leste 6453 Modelo 367' into text field '//*[@id='textarea']'.</msg>
+<arg>${cadastro.campoEndereco}</arg>
+<arg>${cadastro.endereco}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:18:15.212758" elapsed="0.407764"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:15.622533" level="INFO">Clicking element '//input[@id='male']'.</msg>
+<arg>${btncheckbox.checkboxGenero}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:18:15.620989" elapsed="0.190127"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:15.813357" level="INFO">Clicking element '//input[@id='wednesday']'.</msg>
+<arg>${btncheckbox.checkboxDias}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:18:15.811614" elapsed="0.183815"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:15.997642" level="INFO">Selecting options from selection list '//select[@id='country']' by value canada.</msg>
+<arg>${btncheckbox.selectCountry}</arg>
+<arg>canada</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2025-10-07T09:18:15.995932" elapsed="0.180207"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:16.178740" level="INFO">Selecting options from selection list 'css:select#colors' by value red.</msg>
+<arg>${btncheckbox.selectCor}</arg>
+<arg>red</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2025-10-07T09:18:16.176792" elapsed="0.296315"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:16.475852" level="INFO">Selecting options from selection list '//select[@id='animals']' by value lion.</msg>
+<arg>${btncheckbox.selectList}</arg>
+<arg>lion</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2025-10-07T09:18:16.473855" elapsed="0.175200"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:16.651123" level="INFO">Clicking element '//input[@id='datepicker']'.</msg>
+<arg>${data.selectCampoData}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:18:16.649507" elapsed="0.269838"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:16.921943" level="INFO">Clicking element 'css:a.ui-state-default[data-date='24']'.</msg>
+<arg>${data.selectdata1}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:18:16.919848" elapsed="0.225431"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:17.148005" level="INFO">Clicking element '//button[@class='submit-btn']'.</msg>
+<arg>${data.buttonSubmit}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:18:17.145833" elapsed="0.172293"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-07T09:18:27.319520" level="INFO">Slept 10 seconds.</msg>
+<arg>10</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-07T09:18:17.318574" elapsed="10.001138"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:18:14.175639" elapsed="13.144263"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:18:14.172184" elapsed="13.147841"/>
+</kw>
+<kw name="WHEN upload um arquivos" owner="extra_service">
+<kw name="anexar arquivos" owner="extra_dao">
+<kw name="Choose File" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:27.324274" level="INFO">Sending C:\Users\Gledson\photo.jpg to browser.</msg>
+<arg>${anexos.upload}</arg>
+<arg>C:/Users/Gledson/photo.jpg</arg>
+<doc>Inputs the ``file_path`` into the file input field ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:18:27.322482" elapsed="0.059177"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-07T09:18:29.382934" level="INFO">Slept 2 seconds.</msg>
+<arg>02</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-07T09:18:27.382120" elapsed="2.001066"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:29.385334" level="INFO">Clicking element '//button[@type='submit' and text()='Upload Single File']'.</msg>
+<arg>${anexos.buttonUpload }</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:18:29.383631" elapsed="0.310978"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:18:27.321435" elapsed="2.373491"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:18:27.320584" elapsed="2.374560"/>
+</kw>
+<kw name="Take Screenshot" owner="Screenshot" type="TEARDOWN">
+<msg time="2025-10-07T09:18:29.917862" level="INFO" html="true">&lt;a href="screenshot_54.jpg"&gt;&lt;img src="screenshot_54.jpg" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot in JPEG format and embeds it into the log file.</doc>
+<status status="PASS" start="2025-10-07T09:18:29.696782" elapsed="0.221400"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:18:04.074676" elapsed="25.843978"/>
+</test>
+<test id="s1-t2" name="CT002 - Anexar arquivos" line="19">
+<kw name="Abrir navegador" owner="global" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:29.923512" level="INFO">Opening browser 'Chrome' to base url 'https://testautomationpractice.blogspot.com/'.</msg>
+<arg>${url.extra}</arg>
+<arg>${url.BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-10-07T09:18:29.921587" elapsed="6.777436"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:18:29.920975" elapsed="6.778754"/>
+</kw>
+<kw name="GIVEN que faça cadastro no sistema" owner="extra_service">
+<kw name="dados do cadastro" owner="extra_dao">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:36.707805" level="INFO">Typing text 'Fernanda' into text field '//input[@id='name'] '.</msg>
+<arg>${cadastro.campoNome}</arg>
+<arg>${cadastro.nome}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:18:36.704634" elapsed="0.237776"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:36.946045" level="INFO">Typing text 'Fernanda@gmail.com' into text field '//input[@id='email']'.</msg>
+<arg>${cadastro.campoEmail}</arg>
+<arg>${cadastro.email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:18:36.943055" elapsed="0.335802"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:37.280533" level="INFO">Typing text '6123456977' into text field '//input[@id='phone']'.</msg>
+<arg>${cadastro.campoPhone}</arg>
+<arg>${cadastro.telefone}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:18:37.279183" elapsed="0.158113"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:37.441518" level="INFO">Typing text 'FGAN - Rua Leste 6453 Modelo 367' into text field '//*[@id='textarea']'.</msg>
+<arg>${cadastro.campoEndereco}</arg>
+<arg>${cadastro.endereco}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:18:37.437844" elapsed="0.245171"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:37.685264" level="INFO">Clicking element '//input[@id='male']'.</msg>
+<arg>${btncheckbox.checkboxGenero}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:18:37.683509" elapsed="0.136849"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:37.821776" level="INFO">Clicking element '//input[@id='wednesday']'.</msg>
+<arg>${btncheckbox.checkboxDias}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:18:37.820705" elapsed="0.124018"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:37.946141" level="INFO">Selecting options from selection list '//select[@id='country']' by value canada.</msg>
+<arg>${btncheckbox.selectCountry}</arg>
+<arg>canada</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2025-10-07T09:18:37.945061" elapsed="0.150908"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:38.097427" level="INFO">Selecting options from selection list 'css:select#colors' by value red.</msg>
+<arg>${btncheckbox.selectCor}</arg>
+<arg>red</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2025-10-07T09:18:38.096354" elapsed="0.188171"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:38.287960" level="INFO">Selecting options from selection list '//select[@id='animals']' by value lion.</msg>
+<arg>${btncheckbox.selectList}</arg>
+<arg>lion</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2025-10-07T09:18:38.285946" elapsed="0.127407"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:38.414530" level="INFO">Clicking element '//input[@id='datepicker']'.</msg>
+<arg>${data.selectCampoData}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:18:38.413693" elapsed="0.153730"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:38.572387" level="INFO">Clicking element 'css:a.ui-state-default[data-date='24']'.</msg>
+<arg>${data.selectdata1}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:18:38.569207" elapsed="0.185710"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:38.758260" level="INFO">Clicking element '//button[@class='submit-btn']'.</msg>
+<arg>${data.buttonSubmit}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:18:38.755959" elapsed="0.142838"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-07T09:18:48.900480" level="INFO">Slept 10 seconds.</msg>
+<arg>10</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-07T09:18:38.899233" elapsed="10.001443"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:18:36.701715" elapsed="12.199149"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:18:36.700735" elapsed="12.200249"/>
+</kw>
+<kw name="WHEN upload varias imagens uma por vez" owner="extra_service">
+<for flavor="IN">
+<iter>
+<kw name="anexar varias imagens uma por vez" owner="extra_dao">
+<kw name="Choose File" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:48.905240" level="INFO">Sending C:\Users\Gledson\photo.jpg to browser.</msg>
+<arg>${anexos.upload}</arg>
+<arg>${file_path}</arg>
+<doc>Inputs the ``file_path`` into the file input field ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:18:48.904037" elapsed="0.062583"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-07T09:18:50.967790" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-07T09:18:48.966935" elapsed="2.001172"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:50.970557" level="INFO">Clicking element '//button[@type='submit' and text()='Upload Single File']'.</msg>
+<arg>${anexos.buttonUpload}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:18:50.968626" elapsed="0.175240"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-07T09:18:56.145864" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-07T09:18:51.144413" elapsed="5.001638"/>
+</kw>
+<arg>${file}</arg>
+<status status="PASS" start="2025-10-07T09:18:48.903378" elapsed="7.242858"/>
+</kw>
+<var name="${file}">C:/Users/Gledson/photo.jpg</var>
+<status status="PASS" start="2025-10-07T09:18:48.902847" elapsed="7.243501"/>
+</iter>
+<iter>
+<kw name="anexar varias imagens uma por vez" owner="extra_dao">
+<kw name="Choose File" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:56.148316" level="INFO">Sending C:\Users\Gledson\premium_photo.jpg to browser.</msg>
+<arg>${anexos.upload}</arg>
+<arg>${file_path}</arg>
+<doc>Inputs the ``file_path`` into the file input field ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:18:56.147461" elapsed="0.051213"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-07T09:18:58.200780" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-07T09:18:56.199216" elapsed="2.001772"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:18:58.202197" level="INFO">Clicking element '//button[@type='submit' and text()='Upload Single File']'.</msg>
+<arg>${anexos.buttonUpload}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:18:58.201307" elapsed="0.101493"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-07T09:19:03.304261" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-07T09:18:58.303120" elapsed="5.001558"/>
+</kw>
+<arg>${file}</arg>
+<status status="PASS" start="2025-10-07T09:18:56.146945" elapsed="7.157961"/>
+</kw>
+<var name="${file}">C:/Users/Gledson/premium_photo.jpg</var>
+<status status="PASS" start="2025-10-07T09:18:56.146631" elapsed="7.158366"/>
+</iter>
+<iter>
+<kw name="anexar varias imagens uma por vez" owner="extra_dao">
+<kw name="Choose File" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:03.306920" level="INFO">Sending C:\Users\Gledson\uma.jpg to browser.</msg>
+<arg>${anexos.upload}</arg>
+<arg>${file_path}</arg>
+<doc>Inputs the ``file_path`` into the file input field ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:19:03.306052" elapsed="0.048418"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-07T09:19:05.356005" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-07T09:19:03.354997" elapsed="2.001196"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:05.357424" level="INFO">Clicking element '//button[@type='submit' and text()='Upload Single File']'.</msg>
+<arg>${anexos.buttonUpload}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:19:05.356514" elapsed="0.105851"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-07T09:19:10.463600" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-07T09:19:05.462688" elapsed="5.001108"/>
+</kw>
+<arg>${file}</arg>
+<status status="PASS" start="2025-10-07T09:19:03.305546" elapsed="7.158453"/>
+</kw>
+<var name="${file}">C:/Users/Gledson/uma.jpg</var>
+<status status="PASS" start="2025-10-07T09:19:03.305281" elapsed="7.158807"/>
+</iter>
+<var>${file}</var>
+<value>@{FILES}</value>
+<status status="PASS" start="2025-10-07T09:18:48.902354" elapsed="21.561852"/>
+</for>
+<status status="PASS" start="2025-10-07T09:18:48.901894" elapsed="21.562511"/>
+</kw>
+<kw name="Take Screenshot" owner="Screenshot" type="TEARDOWN">
+<msg time="2025-10-07T09:19:10.556524" level="INFO" html="true">&lt;a href="screenshot_55.jpg"&gt;&lt;img src="screenshot_55.jpg" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot in JPEG format and embeds it into the log file.</doc>
+<status status="PASS" start="2025-10-07T09:19:10.465205" elapsed="0.091518"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:18:29.919818" elapsed="40.637395"/>
+</test>
+<test id="s1-t3" name="CTOO3 - Anexar varios arquivos ao mesmo tempo" line="24">
+<kw name="Abrir navegador" owner="global" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:10.566037" level="INFO">Opening browser 'Chrome' to base url 'https://testautomationpractice.blogspot.com/'.</msg>
+<arg>${url.extra}</arg>
+<arg>${url.BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-10-07T09:19:10.563528" elapsed="6.664930"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:19:10.563006" elapsed="6.665762"/>
+</kw>
+<kw name="GIVEN que faça cadastro no sistema" owner="extra_service">
+<kw name="dados do cadastro" owner="extra_dao">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:17.238596" level="INFO">Typing text 'Fernanda' into text field '//input[@id='name'] '.</msg>
+<arg>${cadastro.campoNome}</arg>
+<arg>${cadastro.nome}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:19:17.235737" elapsed="0.301006"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:17.540105" level="INFO">Typing text 'Fernanda@gmail.com' into text field '//input[@id='email']'.</msg>
+<arg>${cadastro.campoEmail}</arg>
+<arg>${cadastro.email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:19:17.537202" elapsed="0.263219"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:17.804590" level="INFO">Typing text '6123456977' into text field '//input[@id='phone']'.</msg>
+<arg>${cadastro.campoPhone}</arg>
+<arg>${cadastro.telefone}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:19:17.800949" elapsed="0.345908"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:18.152985" level="INFO">Typing text 'FGAN - Rua Leste 6453 Modelo 367' into text field '//*[@id='textarea']'.</msg>
+<arg>${cadastro.campoEndereco}</arg>
+<arg>${cadastro.endereco}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:19:18.147692" elapsed="0.420009"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:18.569687" level="INFO">Clicking element '//input[@id='male']'.</msg>
+<arg>${btncheckbox.checkboxGenero}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:19:18.568179" elapsed="0.266848"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:18.837001" level="INFO">Clicking element '//input[@id='wednesday']'.</msg>
+<arg>${btncheckbox.checkboxDias}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:19:18.835493" elapsed="0.166851"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:19.004292" level="INFO">Selecting options from selection list '//select[@id='country']' by value canada.</msg>
+<arg>${btncheckbox.selectCountry}</arg>
+<arg>canada</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2025-10-07T09:19:19.002789" elapsed="0.157645"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:19.162120" level="INFO">Selecting options from selection list 'css:select#colors' by value red.</msg>
+<arg>${btncheckbox.selectCor}</arg>
+<arg>red</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2025-10-07T09:19:19.160972" elapsed="0.263636"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:19.426358" level="INFO">Selecting options from selection list '//select[@id='animals']' by value lion.</msg>
+<arg>${btncheckbox.selectList}</arg>
+<arg>lion</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2025-10-07T09:19:19.425294" elapsed="0.136230"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:19.564119" level="INFO">Clicking element '//input[@id='datepicker']'.</msg>
+<arg>${data.selectCampoData}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:19:19.562118" elapsed="0.215535"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:19.780447" level="INFO">Clicking element 'css:a.ui-state-default[data-date='24']'.</msg>
+<arg>${data.selectdata1}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:19:19.778141" elapsed="0.216029"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:19.999292" level="INFO">Clicking element '//button[@class='submit-btn']'.</msg>
+<arg>${data.buttonSubmit}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:19:19.994803" elapsed="0.152332"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-07T09:19:30.149045" level="INFO">Slept 10 seconds.</msg>
+<arg>10</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-07T09:19:20.147896" elapsed="10.001416"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:19:17.234885" elapsed="12.914850"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:19:17.232477" elapsed="12.917450"/>
+</kw>
+<kw name="WHEN upload varias imagens ao mesmo tempo" owner="extra_service">
+<kw name="anexar varias imagens ao mesmo tempo" owner="extra_dao">
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2025-10-07T09:19:30.153507" level="INFO">${all_files} = C:/Users/Gledson/photo.jpg
+C:/Users/Gledson/premium_photo.jpg
+C:/Users/Gledson/uma.jpg</msg>
+<var>${all_files}</var>
+<arg>SEPARATOR=\n</arg>
+<arg>@{file_paths}</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2025-10-07T09:19:30.152987" elapsed="0.000594"/>
+</kw>
+<kw name="Choose File" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:30.154958" level="INFO">Sending C:\Users\Gledson\photo.jpg
+C:\Users\Gledson\premium_photo.jpg
+C:\Users\Gledson\uma.jpg to browser.</msg>
+<arg>${anexosMutiplus.uploadMutiplus}</arg>
+<arg>${all_files}</arg>
+<doc>Inputs the ``file_path`` into the file input field ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:19:30.153857" elapsed="0.060789"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-07T09:19:32.215660" level="INFO">Slept 2 seconds.</msg>
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-07T09:19:30.215092" elapsed="2.000756"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:32.217042" level="INFO">Clicking element '//button[@type='submit' and text()='Upload Multiple Files']'.</msg>
+<arg>${anexosMutiplus.buttonUploadMutiplus}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:19:32.216189" elapsed="0.155665"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-07T09:19:37.372957" level="INFO">Slept 5 seconds.</msg>
+<arg>05</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-07T09:19:32.372246" elapsed="5.000925"/>
+</kw>
+<arg>@{FILES}</arg>
+<status status="PASS" start="2025-10-07T09:19:30.151453" elapsed="7.221899"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:19:30.150671" elapsed="7.222818"/>
+</kw>
+<kw name="Take Screenshot" owner="Screenshot" type="TEARDOWN">
+<msg time="2025-10-07T09:19:37.468763" level="INFO" html="true">&lt;a href="screenshot_56.jpg"&gt;&lt;img src="screenshot_56.jpg" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot in JPEG format and embeds it into the log file.</doc>
+<status status="PASS" start="2025-10-07T09:19:37.374316" elapsed="0.094628"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:19:10.561899" elapsed="26.907557"/>
+</test>
+<test id="s1-t4" name="CT004 - Selecionar dentro da bara de rolagem suspensa" line="29">
+<kw name="Abrir navegador" owner="global" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:37.474435" level="INFO">Opening browser 'Chrome' to base url 'https://testautomationpractice.blogspot.com/'.</msg>
+<arg>${url.extra}</arg>
+<arg>${url.BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-10-07T09:19:37.472569" elapsed="5.261812"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:19:37.472042" elapsed="5.262666"/>
+</kw>
+<kw name="GIVEN que faça cadastro no sistema" owner="extra_service">
+<kw name="dados do cadastro" owner="extra_dao">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:42.741373" level="INFO">Typing text 'Fernanda' into text field '//input[@id='name'] '.</msg>
+<arg>${cadastro.campoNome}</arg>
+<arg>${cadastro.nome}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:19:42.738175" elapsed="0.244265"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:42.986125" level="INFO">Typing text 'Fernanda@gmail.com' into text field '//input[@id='email']'.</msg>
+<arg>${cadastro.campoEmail}</arg>
+<arg>${cadastro.email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:19:42.982879" elapsed="0.358365"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:43.344006" level="INFO">Typing text '6123456977' into text field '//input[@id='phone']'.</msg>
+<arg>${cadastro.campoPhone}</arg>
+<arg>${cadastro.telefone}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:19:43.341688" elapsed="0.166532"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:43.509817" level="INFO">Typing text 'FGAN - Rua Leste 6453 Modelo 367' into text field '//*[@id='textarea']'.</msg>
+<arg>${cadastro.campoEndereco}</arg>
+<arg>${cadastro.endereco}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:19:43.508522" elapsed="0.223818"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:43.734295" level="INFO">Clicking element '//input[@id='male']'.</msg>
+<arg>${btncheckbox.checkboxGenero}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:19:43.732808" elapsed="0.148411"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:43.882663" level="INFO">Clicking element '//input[@id='wednesday']'.</msg>
+<arg>${btncheckbox.checkboxDias}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:19:43.881580" elapsed="0.121637"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:44.004597" level="INFO">Selecting options from selection list '//select[@id='country']' by value canada.</msg>
+<arg>${btncheckbox.selectCountry}</arg>
+<arg>canada</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2025-10-07T09:19:44.003560" elapsed="0.133460"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:44.138213" level="INFO">Selecting options from selection list 'css:select#colors' by value red.</msg>
+<arg>${btncheckbox.selectCor}</arg>
+<arg>red</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2025-10-07T09:19:44.137341" elapsed="0.214209"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:44.352797" level="INFO">Selecting options from selection list '//select[@id='animals']' by value lion.</msg>
+<arg>${btncheckbox.selectList}</arg>
+<arg>lion</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2025-10-07T09:19:44.351842" elapsed="0.135868"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:44.490232" level="INFO">Clicking element '//input[@id='datepicker']'.</msg>
+<arg>${data.selectCampoData}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:19:44.488218" elapsed="0.170173"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:44.662356" level="INFO">Clicking element 'css:a.ui-state-default[data-date='24']'.</msg>
+<arg>${data.selectdata1}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:19:44.659081" elapsed="0.216192"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:44.880538" level="INFO">Clicking element '//button[@class='submit-btn']'.</msg>
+<arg>${data.buttonSubmit}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:19:44.876140" elapsed="0.139641"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-07T09:19:55.017990" level="INFO">Slept 10 seconds.</msg>
+<arg>10</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-07T09:19:45.016541" elapsed="10.001699"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:19:42.736938" elapsed="12.281509"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:19:42.735586" elapsed="12.283005"/>
+</kw>
+<kw name="WHEN barra de rolagem suspensa" owner="extra_service">
+<kw name="selecionar dentro da barra de rolagem suspensa" owner="extra_dao">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:55.022743" level="INFO">Clicking element '//input[@id='comboBox']'.</msg>
+<arg>${barraRolagem.buttonDrop}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:19:55.021654" elapsed="0.151233"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:19:55.174327" level="INFO">Clicking element '//div[@class='option' and text()='Item 3']'.</msg>
+<arg>${barraRolagem.buttonOpcao}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:19:55.173208" elapsed="0.157995"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-07T09:20:00.332323" level="INFO">Slept 5 seconds.</msg>
+<arg>05</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-07T09:19:55.331544" elapsed="5.001027"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:19:55.020348" elapsed="5.312460"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:19:55.019427" elapsed="5.313523"/>
+</kw>
+<kw name="Take Screenshot" owner="Screenshot" type="TEARDOWN">
+<msg time="2025-10-07T09:20:00.454554" level="INFO" html="true">&lt;a href="screenshot_57.jpg"&gt;&lt;img src="screenshot_57.jpg" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot in JPEG format and embeds it into the log file.</doc>
+<status status="PASS" start="2025-10-07T09:20:00.333883" elapsed="0.120903"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:19:37.470936" elapsed="22.984290"/>
+</test>
+<test id="s1-t5" name="CT005 - Tabela com paginação" line="34">
+<kw name="Abrir navegador" owner="global" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:00.465730" level="INFO">Opening browser 'Chrome' to base url 'https://testautomationpractice.blogspot.com/'.</msg>
+<arg>${url.extra}</arg>
+<arg>${url.BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-10-07T09:20:00.463008" elapsed="3.613177"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:20:00.462294" elapsed="3.614200"/>
+</kw>
+<kw name="GIVEN que faça cadastro no sistema" owner="extra_service">
+<kw name="dados do cadastro" owner="extra_dao">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:04.101335" level="INFO">Typing text 'Fernanda' into text field '//input[@id='name'] '.</msg>
+<arg>${cadastro.campoNome}</arg>
+<arg>${cadastro.nome}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:20:04.098228" elapsed="2.209759"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:06.312479" level="INFO">Typing text 'Fernanda@gmail.com' into text field '//input[@id='email']'.</msg>
+<arg>${cadastro.campoEmail}</arg>
+<arg>${cadastro.email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:20:06.308609" elapsed="0.226932"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:06.539245" level="INFO">Typing text '6123456977' into text field '//input[@id='phone']'.</msg>
+<arg>${cadastro.campoPhone}</arg>
+<arg>${cadastro.telefone}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:20:06.536069" elapsed="0.319662"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:06.858951" level="INFO">Typing text 'FGAN - Rua Leste 6453 Modelo 367' into text field '//*[@id='textarea']'.</msg>
+<arg>${cadastro.campoEndereco}</arg>
+<arg>${cadastro.endereco}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:20:06.856069" elapsed="0.249142"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:07.106751" level="INFO">Clicking element '//input[@id='male']'.</msg>
+<arg>${btncheckbox.checkboxGenero}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:20:07.105676" elapsed="0.141227"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:07.248904" level="INFO">Clicking element '//input[@id='wednesday']'.</msg>
+<arg>${btncheckbox.checkboxDias}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:20:07.247322" elapsed="0.121987"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:07.370485" level="INFO">Selecting options from selection list '//select[@id='country']' by value canada.</msg>
+<arg>${btncheckbox.selectCountry}</arg>
+<arg>canada</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2025-10-07T09:20:07.369629" elapsed="0.145172"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:07.516801" level="INFO">Selecting options from selection list 'css:select#colors' by value red.</msg>
+<arg>${btncheckbox.selectCor}</arg>
+<arg>red</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2025-10-07T09:20:07.515186" elapsed="0.203316"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:07.720079" level="INFO">Selecting options from selection list '//select[@id='animals']' by value lion.</msg>
+<arg>${btncheckbox.selectList}</arg>
+<arg>lion</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2025-10-07T09:20:07.718978" elapsed="0.112140"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:07.832319" level="INFO">Clicking element '//input[@id='datepicker']'.</msg>
+<arg>${data.selectCampoData}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:20:07.831446" elapsed="0.171548"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:08.005837" level="INFO">Clicking element 'css:a.ui-state-default[data-date='24']'.</msg>
+<arg>${data.selectdata1}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:20:08.003667" elapsed="0.180646"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:08.185511" level="INFO">Clicking element '//button[@class='submit-btn']'.</msg>
+<arg>${data.buttonSubmit}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:20:08.184632" elapsed="0.150279"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-07T09:20:18.336229" level="INFO">Slept 10 seconds.</msg>
+<arg>10</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-07T09:20:08.335245" elapsed="10.001222"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:20:04.097478" elapsed="14.239259"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:20:04.095720" elapsed="14.241200"/>
+</kw>
+<kw name="WHEN tabela paginação" owner="extra_dao">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:18.341938" level="INFO">Clicking element '//a[text()='3' and @href='#']'.</msg>
+<arg>${tabelaPaginacao.buttonTabela}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:20:18.340311" elapsed="0.175196"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:18.517556" level="INFO">Clicking element '//td[text()='Portable Charger']/following-sibling::td//input[@type='checkbox']'.</msg>
+<arg>${tabelaPaginacao.buttonPaginacao}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:20:18.515974" elapsed="0.166279"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-07T09:20:23.683554" level="INFO">Slept 5 seconds.</msg>
+<arg>05</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-07T09:20:18.682693" elapsed="5.001105"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:20:18.338525" elapsed="5.345550"/>
+</kw>
+<kw name="Take Screenshot" owner="Screenshot" type="TEARDOWN">
+<msg time="2025-10-07T09:20:23.830899" level="INFO" html="true">&lt;a href="screenshot_58.jpg"&gt;&lt;img src="screenshot_58.jpg" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot in JPEG format and embeds it into the log file.</doc>
+<status status="PASS" start="2025-10-07T09:20:23.684909" elapsed="0.146270"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:20:00.460098" elapsed="23.371459"/>
+</test>
+<test id="s1-t6" name="CT005 - Tabela com paginação" line="39">
+<kw name="Abrir navegador" owner="global" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:23.837036" level="INFO">Opening browser 'Chrome' to base url 'https://testautomationpractice.blogspot.com/'.</msg>
+<arg>${url.extra}</arg>
+<arg>${url.BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-10-07T09:20:23.835148" elapsed="4.179672"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:20:23.834610" elapsed="4.180506"/>
+</kw>
+<kw name="GIVEN que faça cadastro no sistema" owner="extra_service">
+<kw name="dados do cadastro" owner="extra_dao">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:28.039239" level="INFO">Typing text 'Fernanda' into text field '//input[@id='name'] '.</msg>
+<arg>${cadastro.campoNome}</arg>
+<arg>${cadastro.nome}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:20:28.034379" elapsed="2.507643"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:30.544890" level="INFO">Typing text 'Fernanda@gmail.com' into text field '//input[@id='email']'.</msg>
+<arg>${cadastro.campoEmail}</arg>
+<arg>${cadastro.email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:20:30.542507" elapsed="0.455402"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:31.001295" level="INFO">Typing text '6123456977' into text field '//input[@id='phone']'.</msg>
+<arg>${cadastro.campoPhone}</arg>
+<arg>${cadastro.telefone}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:20:30.998413" elapsed="0.194972"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:31.196248" level="INFO">Typing text 'FGAN - Rua Leste 6453 Modelo 367' into text field '//*[@id='textarea']'.</msg>
+<arg>${cadastro.campoEndereco}</arg>
+<arg>${cadastro.endereco}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:20:31.193852" elapsed="0.292344"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:31.488260" level="INFO">Clicking element '//input[@id='male']'.</msg>
+<arg>${btncheckbox.checkboxGenero}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:20:31.486729" elapsed="0.172196"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:31.660974" level="INFO">Clicking element '//input[@id='wednesday']'.</msg>
+<arg>${btncheckbox.checkboxDias}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:20:31.659397" elapsed="0.160234"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:31.822566" level="INFO">Selecting options from selection list '//select[@id='country']' by value canada.</msg>
+<arg>${btncheckbox.selectCountry}</arg>
+<arg>canada</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2025-10-07T09:20:31.820167" elapsed="0.276635"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:32.098888" level="INFO">Selecting options from selection list 'css:select#colors' by value red.</msg>
+<arg>${btncheckbox.selectCor}</arg>
+<arg>red</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2025-10-07T09:20:32.097290" elapsed="0.286207"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:32.385604" level="INFO">Selecting options from selection list '//select[@id='animals']' by value lion.</msg>
+<arg>${btncheckbox.selectList}</arg>
+<arg>lion</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2025-10-07T09:20:32.383982" elapsed="0.251189"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:32.637861" level="INFO">Clicking element '//input[@id='datepicker']'.</msg>
+<arg>${data.selectCampoData}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:20:32.635735" elapsed="0.260663"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:32.898648" level="INFO">Clicking element 'css:a.ui-state-default[data-date='24']'.</msg>
+<arg>${data.selectdata1}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:20:32.896886" elapsed="0.202406"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:33.102999" level="INFO">Clicking element '//button[@class='submit-btn']'.</msg>
+<arg>${data.buttonSubmit}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:20:33.100367" elapsed="0.177076"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-07T09:20:43.278736" level="INFO">Slept 10 seconds.</msg>
+<arg>10</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-07T09:20:33.277892" elapsed="10.001030"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:20:28.033515" elapsed="15.245592"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:20:28.031221" elapsed="15.247999"/>
+</kw>
+<kw name="WHEN capturar e Aceitar Alert" owner="extra_service">
+<kw name="capturar Aceitar Alert" owner="extra_dao">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:43.283961" level="INFO">Clicking element '//button[text()='Simple Alert']'.</msg>
+<arg>${capturarAlert.buttonAlert}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:20:43.282437" elapsed="0.150735"/>
+</kw>
+<kw name="Alert Should Be Present" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:43.434133" level="INFO">HANDLE::&lt;class 'NoneType'&gt;::None</msg>
+<arg>I am an alert box!</arg>
+<arg>action=ACCEPT</arg>
+<doc>Verifies that an alert is present and by default, accepts it.</doc>
+<status status="PASS" start="2025-10-07T09:20:43.433649" elapsed="0.011408"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-07T09:20:48.446640" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-07T09:20:43.445575" elapsed="5.001464"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:20:43.280794" elapsed="5.166453"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:20:43.279854" elapsed="5.167514"/>
+</kw>
+<kw name="Take Screenshot" owner="Screenshot" type="TEARDOWN">
+<msg time="2025-10-07T09:20:48.578731" level="INFO" html="true">&lt;a href="screenshot_59.jpg"&gt;&lt;img src="screenshot_59.jpg" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot in JPEG format and embeds it into the log file.</doc>
+<status status="PASS" start="2025-10-07T09:20:48.448203" elapsed="0.130864"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:20:23.832803" elapsed="24.746917"/>
+</test>
+<test id="s1-t7" name="CT006 - Capturar e Aceitar mutiplos Alert" line="43">
+<kw name="Abrir navegador" owner="global" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:48.590553" level="INFO">Opening browser 'Chrome' to base url 'https://testautomationpractice.blogspot.com/'.</msg>
+<arg>${url.extra}</arg>
+<arg>${url.BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-10-07T09:20:48.584647" elapsed="5.456131"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:20:48.583471" elapsed="5.457618"/>
+</kw>
+<kw name="GIVEN que faça cadastro no sistema" owner="extra_service">
+<kw name="dados do cadastro" owner="extra_dao">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:54.049345" level="INFO">Typing text 'Fernanda' into text field '//input[@id='name'] '.</msg>
+<arg>${cadastro.campoNome}</arg>
+<arg>${cadastro.nome}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:20:54.045161" elapsed="0.242980"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:54.291209" level="INFO">Typing text 'Fernanda@gmail.com' into text field '//input[@id='email']'.</msg>
+<arg>${cadastro.campoEmail}</arg>
+<arg>${cadastro.email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:20:54.288888" elapsed="0.211986"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:54.504012" level="INFO">Typing text '6123456977' into text field '//input[@id='phone']'.</msg>
+<arg>${cadastro.campoPhone}</arg>
+<arg>${cadastro.telefone}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:20:54.501511" elapsed="0.306848"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:54.810905" level="INFO">Typing text 'FGAN - Rua Leste 6453 Modelo 367' into text field '//*[@id='textarea']'.</msg>
+<arg>${cadastro.campoEndereco}</arg>
+<arg>${cadastro.endereco}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:20:54.809156" elapsed="0.253562"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:55.064097" level="INFO">Clicking element '//input[@id='male']'.</msg>
+<arg>${btncheckbox.checkboxGenero}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:20:55.063063" elapsed="0.137867"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:55.203066" level="INFO">Clicking element '//input[@id='wednesday']'.</msg>
+<arg>${btncheckbox.checkboxDias}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:20:55.201449" elapsed="0.127518"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:55.330985" level="INFO">Selecting options from selection list '//select[@id='country']' by value canada.</msg>
+<arg>${btncheckbox.selectCountry}</arg>
+<arg>canada</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2025-10-07T09:20:55.329424" elapsed="0.144207"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:55.475756" level="INFO">Selecting options from selection list 'css:select#colors' by value red.</msg>
+<arg>${btncheckbox.selectCor}</arg>
+<arg>red</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2025-10-07T09:20:55.474085" elapsed="0.205580"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:55.681569" level="INFO">Selecting options from selection list '//select[@id='animals']' by value lion.</msg>
+<arg>${btncheckbox.selectList}</arg>
+<arg>lion</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2025-10-07T09:20:55.680106" elapsed="0.129557"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:55.811142" level="INFO">Clicking element '//input[@id='datepicker']'.</msg>
+<arg>${data.selectCampoData}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:20:55.810020" elapsed="0.217697"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:56.029379" level="INFO">Clicking element 'css:a.ui-state-default[data-date='24']'.</msg>
+<arg>${data.selectdata1}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:20:56.028081" elapsed="0.185974"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:20:56.216379" level="INFO">Clicking element '//button[@class='submit-btn']'.</msg>
+<arg>${data.buttonSubmit}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:20:56.214823" elapsed="0.161038"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-07T09:21:06.377165" level="INFO">Slept 10 seconds.</msg>
+<arg>10</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-07T09:20:56.376334" elapsed="10.001072"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:20:54.044275" elapsed="12.333410"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:20:54.041980" elapsed="12.335896"/>
+</kw>
+<kw name="WHEN aceitar mutiplos Alert" owner="extra_dao">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:21:06.381570" level="INFO">Clicking element '//button[text()='Confirmation Alert']'.</msg>
+<arg>${capturarAlert.buttonMutiplus}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-07T09:21:06.379571" elapsed="0.148050"/>
+</kw>
+<kw name="Alert Should Be Present" owner="SeleniumLibrary">
+<msg time="2025-10-07T09:21:06.528292" level="INFO">HANDLE::&lt;class 'NoneType'&gt;::None</msg>
+<arg>Press a button!</arg>
+<arg>action=ACCEPT</arg>
+<doc>Verifies that an alert is present and by default, accepts it.</doc>
+<status status="PASS" start="2025-10-07T09:21:06.527968" elapsed="0.013670"/>
+</kw>
+<status status="PASS" start="2025-10-07T09:21:06.378912" elapsed="0.163067"/>
+</kw>
+<kw name="Take Screenshot" owner="Screenshot" type="TEARDOWN">
+<msg time="2025-10-07T09:21:06.685550" level="INFO" html="true">&lt;a href="screenshot_60.jpg"&gt;&lt;img src="screenshot_60.jpg" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot in JPEG format and embeds it into the log file.</doc>
+<status status="PASS" start="2025-10-07T09:21:06.542913" elapsed="0.142884"/>
+</kw>
+<tag>dup</tag>
+<status status="PASS" start="2025-10-07T09:20:48.581951" elapsed="18.104213"/>
+</test>
+<status status="PASS" start="2025-10-07T09:18:03.280304" elapsed="183.407679"/>
+</suite>
+<statistics>
+<total>
+<stat pass="7" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">dup</stat>
+</tag>
+<suite>
+<stat name="Extra" id="s1" pass="7" fail="0" skip="0">Extra</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-10-07T09:18:03.349085" level="WARN">Imported library 'C:\projetos-robot\testresource\pageobjects\extra_po.py' contains no keywords.</msg>
+<msg time="2025-10-07T09:20:23.833390" level="WARN">Multiple tests with name 'CT005 - Tabela com paginação' executed in suite 'Extra'.</msg>
+</errors>
+</robot>
